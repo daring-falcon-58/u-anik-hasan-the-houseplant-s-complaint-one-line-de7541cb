@@ -1,0 +1,13 @@
+# Builder working files — never part of the entry snapshot.
+kit/
+kit-download.tar.gz
+kit.json
+requirements.json
+live-titles.txt
+SOAL.md
+PROGRAM-BRIEF.md
+CANDIDATES.md
+SUBMIT-READY.md
+HELD-REPORT.md
+builder-houseplant.log
+__pycache__/
